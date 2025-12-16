@@ -1,0 +1,2 @@
+D:\code\huffman\huffman\x64\Debug\huffman.exe
+C:\Users\velas\Desktop\proyectos\huffman\huffman\x64\Debug\huffman.exe
